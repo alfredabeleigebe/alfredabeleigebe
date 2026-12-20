@@ -18,7 +18,7 @@ Computer Science student at Bingham University, building things with code and le
 ## Featured projects
 - [Shopping Cart](https://github.com/alfredabeleigebe/shopping-cart)
 - [Password Generator and Login](https://github.com/alfredabeleigebe/password-generator-login)
-- [Rock Paper Scissors](https://github.com/alfredabeleigebe/rock-paper-scissors)
+- [Rock Paper Scissors](https://github.com/alfredabeleigebe/rock_paper_scissors)
 <!--
 **alfredabeleigebe/alfredabeleigebe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
