@@ -16,9 +16,8 @@ Computer Science student at Bingham University, building things with code and le
 ![Stats](https://github-readme-stats.vercel.app/api?username=alfredabeleigebe&show_icons=true&theme=tokyonight)
 
 ## Featured projects
+- [currency-converter](https://github.com/alfredabeleigebe/currency-converter)
 - [Shopping Cart](https://github.com/alfredabeleigebe/shopping-cart)
-- [Password Generator and Login](https://github.com/alfredabeleigebe/PasswordGenerator-Login )
-- [Rock Paper Scissors](https://github.com/alfredabeleigebe/rock_paper_scissors)
 <!--
 **alfredabeleigebe/alfredabeleigebe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
